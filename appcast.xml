@@ -6,6 +6,15 @@
     <description>Updates of Wilco Host, the Mac side of Wilco.</description>
     <language>en</language>
     <item>
+      <title>Version 1.2.0</title>
+      <pubDate>Sun, 27 Dec 2026 05:02:39 +0000</pubDate>
+      <sparkle:version>202612270458</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/MatrixReligio/wilco-releases/releases/tag/v1.2.0</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/MatrixReligio/wilco-releases/releases/download/v1.2.0/Wilco-Host-1.2.0.dmg" length="8239341" type="application/octet-stream" sparkle:edSignature="9LffXZOJOk7ZGvkR0vNU+yIr+kzw2MHBvkpy5FMjifkxmi8EKp0r0tobHBTmrkrraul1t7bNkJZp446Ks1IHCg=="/>
+    </item>
+    <item>
       <title>Version 1.1.0</title>
       <pubDate>Sat, 26 Dec 2026 20:06:32 +0000</pubDate>
       <sparkle:version>202612262003</sparkle:version>
