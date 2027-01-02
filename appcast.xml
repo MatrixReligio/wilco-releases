@@ -11,7 +11,36 @@
       <sparkle:version>300000000018</sparkle:version>
       <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/MatrixReligio/wilco-releases/releases/tag/v1.5.0</sparkle:releaseNotesLink>
+      <description xml:lang="en"><![CDATA[<!doctype html><html lang="en"><head><meta charset="utf-8"><style>html { color-scheme: light dark; }
+body { margin: 12px 16px; font: 13px/1.45 -apple-system, sans-serif; overflow-wrap: anywhere; }
+h2 { font: 600 1em/1.4 -apple-system, sans-serif; margin: 0 0 2px; }
+p { margin: 0; color: #45454b; }
+p + h2 { margin-top: 12px; }
+@media (prefers-color-scheme: dark) { p { color: #d1d1d6; } }</style></head><body>
+<h2>Find a conversation</h2><p>Search what you or Pi wrote in shared sessions. Move an idle session to the Trash on your Mac.</p>
+<h2>Keep working from your phone</h2><p>Switch Macs from Home, reply from a notification, or share a link, photo or file to Wilco.</p>
+<h2>Clearer usage reports</h2><p>Copied history counts once. Moving a session to the Trash preserves its usage, and missing prices are flagged.</p>
+</body></html>]]></description>
+      <description xml:lang="zh-Hans"><![CDATA[<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><style>html { color-scheme: light dark; }
+body { margin: 12px 16px; font: 13px/1.45 -apple-system, sans-serif; overflow-wrap: anywhere; }
+h2 { font: 600 1em/1.4 -apple-system, sans-serif; margin: 0 0 2px; }
+p { margin: 0; color: #45454b; }
+p + h2 { margin-top: 12px; }
+@media (prefers-color-scheme: dark) { p { color: #d1d1d6; } }</style></head><body>
+<h2>查找和整理会话</h2><p>在共享会话中搜索你和 Pi 说过的话，也可以将空闲会话移到 Mac 的废纸篓。</p>
+<h2>在手机上继续工作</h2><p>从主屏切换 Mac，直接回复通知，或从其他应用分享链接、照片和文件到 Wilco。</p>
+<h2>用量统计更准确</h2><p>复制的历史记录只统计一次。会话移入废纸篓后仍保留用量，缺少价格时也会标明。</p>
+</body></html>]]></description>
+      <description xml:lang="zh-Hant"><![CDATA[<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><style>html { color-scheme: light dark; }
+body { margin: 12px 16px; font: 13px/1.45 -apple-system, sans-serif; overflow-wrap: anywhere; }
+h2 { font: 600 1em/1.4 -apple-system, sans-serif; margin: 0 0 2px; }
+p { margin: 0; color: #45454b; }
+p + h2 { margin-top: 12px; }
+@media (prefers-color-scheme: dark) { p { color: #d1d1d6; } }</style></head><body>
+<h2>尋找與整理對話</h2><p>在共享的對話中搜尋你和 Pi 說過的話，也可以將閒置的對話移到 Mac 的垃圾桶。</p>
+<h2>在手機上繼續工作</h2><p>從主畫面切換 Mac，直接回覆通知，或從其他 App 分享連結、照片和檔案到 Wilco。</p>
+<h2>用量統計更準確</h2><p>複製的歷史記錄只計算一次。對話移到垃圾桶後仍會保留用量，缺少價格時也會標明。</p>
+</body></html>]]></description>
       <enclosure url="https://github.com/MatrixReligio/wilco-releases/releases/download/v1.5.0/Wilco-Host-1.5.0.dmg" length="8856735" type="application/octet-stream" sparkle:edSignature="/Hqp/vhSWHWeIZlcUsY92GrVGI0bEvZaw6sg6as2BZbTY+HWcg1Y/GrmldIJNOYqoKxxbHurj86qm13E5RILCA=="/>
     </item>
     <item>
